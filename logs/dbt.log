@@ -1,0 +1,52 @@
+[0m22:43:10.942185 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cde5d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e7c6710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e7c6990>]}
+
+
+============================== 22:43:10.945410 | 61e10699-5818-4492-84ea-113e1c0998ec ==============================
+[0m22:43:10.945410 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m22:43:10.945729 [debug] [MainThread]: running dbt with arguments {'hints_enabled': 'True', 'indirect_selection': 'eager', 'warn_error': 'None', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'partial_parse': 'True', 'debug': 'False', 'empty': 'None', 'log_format': 'default', 'fail_fast': 'False', 'no_print': 'None', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'profiles_dir': '/Users/lubov/.dbt', 'introspect': 'True', 'maximum_seed_size_mib': '1', 'quiet': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'use_colors': 'True', 'invocation_command': 'dbt init sc_dwh', 'version_check': 'True'}
+[0m22:43:10.945902 [debug] [MainThread]: Tracking: tracking
+[0m22:43:10.955167 [info ] [MainThread]: Creating dbt configuration folder at /Users/lubov/.dbt
+[0m22:43:10.955990 [debug] [MainThread]: Starter project path: /Users/lubov/sc_live_dwh/venv/lib/python3.14/site-packages/dbt/include/starter_project
+[0m22:43:10.959132 [info ] [MainThread]: Setting up your profile.
+[0m22:46:22.423532 [info ] [MainThread]: Profile sc_dwh written to /Users/lubov/.dbt/profiles.yml using target's profile_template.yml and your supplied values.
+[0m22:46:22.430761 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m22:46:22.432378 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m22:46:22.432778 [info ] [MainThread]: python version: 3.14.5
+[0m22:46:22.433112 [info ] [MainThread]: python path: /Users/lubov/sc_live_dwh/venv/bin/python3.14
+[0m22:46:22.433461 [info ] [MainThread]: os info: macOS-26.6.2-arm64-arm-64bit-Mach-O
+[0m22:46:22.466066 [info ] [MainThread]: Using profiles dir at /Users/lubov/.dbt
+[0m22:46:22.466512 [info ] [MainThread]: Using profiles.yml file at /Users/lubov/.dbt/profiles.yml
+[0m22:46:22.466719 [info ] [MainThread]: Using dbt_project.yml file at /Users/lubov/sc_live_dwh/sc_dwh/dbt_project.yml
+[0m22:46:22.467493 [info ] [MainThread]: adapter type: postgres
+[0m22:46:22.467745 [info ] [MainThread]: adapter version: 1.11.0
+[0m22:46:22.529922 [info ] [MainThread]: Configuration:
+[0m22:46:22.530177 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m22:46:22.530299 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m22:46:22.530404 [info ] [MainThread]: Required dependencies:
+[0m22:46:22.530672 [debug] [MainThread]: Executing "git --help"
+[0m22:46:22.567646 [debug] [MainThread]: STDOUT: "b''"
+[0m22:46:22.568121 [debug] [MainThread]: STDERR: "b'xcode-select: note: No developer tools were found, requesting install.\nIf developer tools are located at a non-default location on disk, use `sudo xcode-select --switch path/to/Xcode.app` to specify the Xcode that you wish to use for command line developer tools, and cancel the installation dialog.\nSee `man xcode-select` for more details.\n'"
+[0m22:46:22.568255 [debug] [MainThread]: command return code=1
+[0m22:46:22.568463 [info ] [MainThread]: Debug validation encountered an error
+[0m22:46:22.568807 [info ] [MainThread]: Your new dbt project "sc_dwh" was created!
+Initialized new project in /Users/lubov/sc_live_dwh/sc_dwh/sc_dwh
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:46:22.568961 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m22:46:22.597812 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 191.71904, "process_in_blocks": "0", "process_kernel_time": 0.19911, "process_mem_max_rss": "135528448", "process_out_blocks": "0", "process_user_time": 1.04378}
+[0m22:46:22.598255 [debug] [MainThread]: Command `dbt init` succeeded at 22:46:22.598158 after 191.72 seconds
+[0m22:46:22.598609 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e5ef100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10eec0950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d96b350>]}
+[0m22:46:22.598935 [debug] [MainThread]: Flushing usage events
+[0m22:46:23.740792 [debug] [MainThread]: An error was encountered while trying to flush usage events

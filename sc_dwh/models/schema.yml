@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: dm_parcels_analytics
+    description: "Главная аналитическая витрина посылок сортировочного центра"
+    columns:
+      - name: parcel_id
+        description: "Уникальный ID посылки (зерно витрины)"
+        tests:
+          - unique
+          - not_null
+      - name: is_missort
+        description: "Флаг засыла (1 - засыл, 0 - штатно)"
+        tests:
+          - accepted_values:
+              values: [0, 1]
+      - name: is_no_read
+        tests:
+          - accepted_values:
+              values: [0, 1]
+

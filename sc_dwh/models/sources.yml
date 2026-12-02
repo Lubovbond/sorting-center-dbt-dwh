@@ -1,0 +1,29 @@
+version: 2
+
+sources:
+  - name: wms_raw
+    schema: raw
+    description: "Сырой слой данных из складской системы (WMS)"
+    tables:
+      - name: parcels
+        description: "Реестр посылок"
+        columns:
+          - name: parcel_id
+            tests:
+              - unique
+              - not_null
+      - name: scan_events
+        description: "Лог сканирований посылок по этапам"
+        columns:
+          - name: event_id
+            tests:
+              - unique
+              - not_null
+          - name: event_type
+            tests:
+              - accepted_values:
+                  values: ['INBOUND', 'SORTED', 'OUTBOUND']
+      - name: routes
+        description: "Справочник рейсов"
+      - name: employees
+        description: "Справочник сотрудников СЦ"

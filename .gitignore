@@ -1,0 +1,6 @@
+venv/
+.DS_Store
+__pycache__/
+sc_dwh/target/
+sc_dwh/dbt_packages/
+sc_dwh/logs/
